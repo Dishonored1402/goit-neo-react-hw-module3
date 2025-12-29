@@ -1,0 +1,11 @@
+/* src/components/ContactList/ContactList.module.css */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 14px;
+}
+
+.item {
+}

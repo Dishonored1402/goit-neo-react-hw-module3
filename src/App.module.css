@@ -1,0 +1,9 @@
+.container {
+  max-width: 520px;
+  padding: 24px;
+}
+.title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0 0 16px;
+}
